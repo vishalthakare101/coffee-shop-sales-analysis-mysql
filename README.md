@@ -48,9 +48,6 @@ Coffee-Shop-Sales-Analysis-MySQL
 ├── 09_Top_Products_Analysis.sql
 ├── 10_Day_Hour_Analysis.sql
 │
-├── Dataset
-│   └── coffee_shop_sales.csv
-│
 └── README.md
 ```
 
