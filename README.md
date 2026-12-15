@@ -2,9 +2,9 @@
 
 ## 📌 Project Overview
 
-This project analyzes transactional data from a coffee shop using **MySQL** to uncover sales trends, customer purchasing patterns, product performance, and store-level insights.
+This project demonstrates end-to-end sales analysis using MySQL. The analysis focuses on business KPIs, sales trends, store performance, product performance, customer purchasing behavior, and operational insights.
 
-The goal is to transform raw sales data into meaningful business insights using SQL queries, aggregations, Common Table Expressions (CTEs), window functions, and KPI analysis techniques commonly used by Data Analysts.
+The objective is to apply SQL techniques such as aggregations, Common Table Expressions (CTEs), window functions, ranking functions, date functions, and KPI calculations to solve real-world business problems commonly encountered in Data Analyst roles.
 
 ---
 
@@ -19,7 +19,7 @@ This project aims to answer the following business questions:
 - Which product category performs best?
 - What are the top-selling products?
 - Do weekdays generate more revenue than weekends?
-- Which hours and days generate the highest sales?
+- Which days and hours generate the highest sales?
 
 ---
 
@@ -34,7 +34,7 @@ This project aims to answer the following business questions:
 ## 📂 Project Structure
 
 ```text
-Coffee-Shop-Sales-Analysis-MySQL
+coffee-shop-sales-analysis-mysql
 │
 ├── 00_Database_Setup.sql
 ├── 01_Data_Cleaning.sql
@@ -55,20 +55,22 @@ Coffee-Shop-Sales-Analysis-MySQL
 
 ## 🧹 Data Cleaning
 
-The raw dataset was cleaned and standardized before analysis.
+The raw data was cleaned and standardized before analysis.
 
 ### Cleaning Activities
 
-- Converted transaction date into MySQL DATE format
-- Converted transaction time into MySQL TIME format
-- Renamed corrupted transaction_id column
-- Validated transformed data
+- Converted transaction dates into MySQL DATE format
+- Converted transaction times into MySQL TIME format
+- Fixed corrupted column names
+- Verified transformed data
 
 ---
 
 ## ✅ Data Validation
 
-Several validation checks were performed to ensure data quality:
+Several validation checks were performed to ensure data quality and consistency.
+
+### Validation Activities
 
 - Row count verification
 - Duplicate transaction detection
@@ -76,7 +78,7 @@ Several validation checks were performed to ensure data quality:
 - Date range verification
 - Time range verification
 - Negative quantity checks
-- Negative price checks
+- Negative unit price checks
 - Product category validation
 - Store location validation
 
@@ -84,16 +86,16 @@ Several validation checks were performed to ensure data quality:
 
 ## 📊 KPI Analysis
 
-### KPI 1 - Total Sales Analysis
+### KPI 1: Total Sales Analysis
 
-Business Questions:
+**Business Questions**
 
 1. Calculate total sales for each month.
 2. Determine month-over-month sales increase or decrease.
 3. Calculate monthly sales difference.
 4. Calculate month-over-month sales growth percentage.
 
-SQL Concepts Used:
+**SQL Concepts Used**
 
 - SUM()
 - LAG()
@@ -103,16 +105,16 @@ SQL Concepts Used:
 
 ---
 
-### KPI 2 - Total Orders Analysis
+### KPI 2: Total Orders Analysis
 
-Business Questions:
+**Business Questions**
 
 1. Calculate total orders for each month.
 2. Determine monthly order increase or decrease.
 3. Calculate monthly order difference.
 4. Calculate order growth percentage.
 
-SQL Concepts Used:
+**SQL Concepts Used**
 
 - COUNT()
 - LAG()
@@ -121,16 +123,16 @@ SQL Concepts Used:
 
 ---
 
-### KPI 3 - Total Quantity Sold Analysis
+### KPI 3: Total Quantity Sold Analysis
 
-Business Questions:
+**Business Questions**
 
 1. Calculate total quantity sold for each month.
 2. Determine quantity increase or decrease.
 3. Calculate quantity difference.
 4. Calculate quantity growth percentage.
 
-SQL Concepts Used:
+**SQL Concepts Used**
 
 - SUM()
 - LAG()
@@ -146,9 +148,9 @@ Performed date-level KPI analysis including:
 - Daily Total Sales
 - Daily Total Orders
 - Daily Quantity Sold
-- KPI Formatting in K notation
+- KPI Formatting in K Notation
 
-Example:
+**Example**
 
 ```text
 156728 → 156.73 K
@@ -158,20 +160,17 @@ Example:
 
 ## 📈 Sales Trend Analysis
 
-Business Questions:
+### Business Questions
 
 - Calculate average daily sales
 - Display daily sales
 - Compare daily sales against average daily sales
-- Classify sales as:
+- Classify sales performance as:
+  - Above Average
+  - Below Average
+  - Average
 
-```text
-Above Average
-Below Average
-Average
-```
-
-SQL Concepts Used:
+### SQL Concepts Used
 
 - CTE
 - AVG()
@@ -182,7 +181,7 @@ SQL Concepts Used:
 
 ## 📆 Weekday vs Weekend Analysis
 
-Business Questions:
+### Business Questions
 
 - Classify transactions as Weekday or Weekend
 - Calculate total sales by day type
@@ -192,14 +191,14 @@ Business Questions:
 
 ## 🏪 Store Location Analysis
 
-Business Questions:
+### Business Questions
 
 - Total sales by store location
 - Rank store locations
-- Best-performing store
-- Lowest-performing store
+- Best-performing store location
+- Lowest-performing store location
 
-SQL Concepts Used:
+### SQL Concepts Used
 
 - DENSE_RANK()
 - CTE
@@ -209,43 +208,41 @@ SQL Concepts Used:
 
 ## 📦 Product Category Analysis
 
-Business Questions:
+### Business Questions
 
 - Total sales by category
-- Rank categories
-- Best-selling category
-- Lowest-selling category
+- Rank product categories
+- Best-performing category
+- Lowest-performing category
 
 ---
 
 ## 🏆 Top Products Analysis
 
-Business Questions:
+### Business Questions
 
 - Total sales by product type
-- Product ranking
-- Top 10 products
+- Rank product types
+- Top 10 performing products
 - Best-selling product
 
 ---
 
 ## ⏰ Day & Hour Analysis
 
-Business Questions:
-
 ### Day Analysis
 
-- Sales by weekday
+- Sales by day of the week
 - Highest sales day
 - Lowest sales day
 
 ### Hour Analysis
 
-- Sales by hour
+- Sales by hour of the day
 - Highest sales hour
 - Lowest sales hour
 
-SQL Concepts Used:
+### SQL Concepts Used
 
 - DAYNAME()
 - WEEKDAY()
@@ -264,39 +261,41 @@ SQL Concepts Used:
 - CASE
 - Aggregate Functions
 - Date Functions
-- String Functions
-- Common Table Expressions (CTEs)
 - Window Functions
+- Common Table Expressions (CTEs)
 - LAG()
 - DENSE_RANK()
 - Data Cleaning
 - Data Validation
-- Business KPI Analysis
+- KPI Analysis
+- Business Analytics
 
 ---
 
-## 📌 Key Business Insights
+## 💼 Skills Demonstrated
 
-- Monthly sales trends can be tracked using MoM growth analysis.
-- Product categories contribute differently to total revenue.
-- Certain store locations outperform others.
-- Sales vary significantly by day and hour.
-- Weekdays and weekends generate different revenue patterns.
-- Identifying top-performing products helps support inventory and marketing decisions.
+- Data Cleaning
+- Data Validation
+- Business KPI Analysis
+- Sales Trend Analysis
+- Store Performance Analysis
+- Product Performance Analysis
+- Time-Series Analysis
+- Window Functions
+- Analytical Problem Solving
 
 ---
 
 ## 🚀 Project Outcome
 
-This project demonstrates how MySQL can be used to:
+This project demonstrates practical SQL skills used in real-world Data Analyst roles, including:
 
-- Clean and validate data
-- Build business KPIs
-- Perform trend analysis
-- Rank business entities
-- Generate actionable insights
-
-It showcases practical SQL skills used in real-world Data Analyst roles.
+- Cleaning and validating transactional data
+- Building business KPIs
+- Performing trend analysis
+- Ranking business entities
+- Generating actionable business insights
+- Applying advanced SQL techniques to solve business problems
 
 ---
 
@@ -304,6 +303,8 @@ It showcases practical SQL skills used in real-world Data Analyst roles.
 
 **Vishal Thakare**
 
-Aspiring Data Analyst | SQL | Excel | Power BI | Python
+Aspiring Data Analyst
+
+**Skills:** SQL | Excel | Power BI | Python
 
 Currently building end-to-end analytics projects to develop job-ready Data Analytics skills.
