@@ -4,7 +4,7 @@
 
 This project demonstrates end-to-end sales analysis using MySQL. The analysis focuses on business KPIs, sales trends, store performance, product performance, customer purchasing behavior, and operational insights.
 
-The objective is to apply SQL techniques such as aggregations, Common Table Expressions (CTEs), window functions, ranking functions, date functions, and KPI calculations to solve real-world business problems commonly encountered in Data Analyst roles.
+The objective is to apply SQL techniques such as Aggregations, Common Table Expressions (CTEs), Window Functions, Ranking Functions, Date Functions, and KPI calculations to solve real-world business problems commonly encountered in Data Analyst roles.
 
 ---
 
@@ -36,20 +36,46 @@ This project aims to answer the following business questions:
 ```text
 coffee-shop-sales-analysis-mysql
 │
-├── 00_Database_Setup.sql
-├── 01_Data_Cleaning.sql
-├── 02_Data_Validation.sql
-├── 03_KPI_Analysis.sql
-├── 04_Calendar_Analysis.sql
-├── 05_Sales_Trend_Analysis.sql
-├── 06_Weekday_Weekend_Analysis.sql
-├── 07_Store_Location_Analysis.sql
-├── 08_Product_Category_Analysis.sql
-├── 09_Top_Products_Analysis.sql
-├── 10_Day_Hour_Analysis.sql
+├── MYSQL Files
+│   ├── 00_Database_Setup.sql
+│   ├── 01_Data_Cleaning.sql
+│   ├── 02_Data_Validation.sql
+│   ├── 03_KPI_Analysis.sql
+│   ├── 04_Calendar_Analysis.sql
+│   ├── 05_Sales_Trend_Analysis.sql
+│   ├── 06_Weekday_Weekend_Analysis.sql
+│   ├── 07_Store_Location_Analysis.sql
+│   ├── 08_Product_Category_Analysis.sql
+│   ├── 09_Top_Products_Analysis.sql
+│   └── 10_Day_Hour_Analysis.sql
+│
+├── Screenshots
+│   ├── 01_KPI_1_Sales_Growth_Analysis.png
+│   ├── 02_KPI_2_Orders_Growth_Analysis.png
+│   ├── 03_KPI_3_Quantity_Growth_Analysis.png
+│   ├── 04_Sales_Trend_Analysis.png
+│   ├── 05_Store_Location_Ranking.png
+│   ├── 06_Product_Category_Analysis.png
+│   ├── 07_Top_Products_Analysis.png
+│   └── 08_Day_Hour_Analysis.png
 │
 └── README.md
 ```
+
+---
+
+## 📸 Query Output Screenshots
+
+The project includes output screenshots from major analyses:
+
+- KPI 1 - Sales Growth Analysis
+- KPI 2 - Orders Growth Analysis
+- KPI 3 - Quantity Growth Analysis
+- Sales Trend Analysis
+- Store Location Analysis
+- Product Category Analysis
+- Top Products Analysis
+- Day & Hour Analysis
 
 ---
 
@@ -150,7 +176,7 @@ Performed date-level KPI analysis including:
 - Daily Quantity Sold
 - KPI Formatting in K Notation
 
-**Example**
+Example:
 
 ```text
 156728 → 156.73 K
@@ -162,9 +188,9 @@ Performed date-level KPI analysis including:
 
 ### Business Questions
 
-- Calculate average daily sales
-- Display daily sales
-- Compare daily sales against average daily sales
+- Calculate Average Daily Sales
+- Display Daily Sales
+- Compare Daily Sales against Average Daily Sales
 - Classify sales performance as:
   - Above Average
   - Below Average
@@ -248,6 +274,20 @@ Performed date-level KPI analysis including:
 - WEEKDAY()
 - HOUR()
 - DENSE_RANK()
+
+---
+
+## 📌 Key Business Insights
+
+- Sales increased from **81,678** in January to **166,486** in June.
+- May recorded the highest month-over-month sales growth at **31.77%**.
+- Total orders increased from **17,314** in January to **35,352** in June.
+- Total quantity sold increased from **24,870** units in January to **50,942** units in June.
+- Hell's Kitchen was the highest-performing store location with total sales of **236,511**.
+- Coffee was the highest-performing product category with total sales of **269,952**.
+- Barista Espresso was the best-selling product with total sales of **91,406**.
+- Monday generated the highest revenue among all weekdays.
+- Coffee and Tea together contributed the majority of category revenue.
 
 ---
 
